@@ -1,0 +1,1 @@
+Cara membuat unit test di golang, share aja ke AI yang ingin di unit test, contoh controller atau user controller. nanti ai akan membuat semua antisipasi dari semua unit test dan ini efisiensi bangett.
